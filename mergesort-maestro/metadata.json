@@ -1,0 +1,5 @@
+{
+  "name": "MergeSort Maestro",
+  "description": "An interactive, visually-rich Merge Sort simulator that explains the divide-and-conquer strategy through real-time animations and AI-powered educational insights.",
+  "requestFramePermissions": []
+}
